@@ -1,0 +1,22 @@
+Python.- Python is high-level, interpreted general-purpose programming language.
+
+Widely Used for - Data Engineering, Web Developement, Data Science, Machine Learning, Automation, API Integration, ETL/ETL Pipeline, Azure Databricks & Pyspark
+
+Mutable vs immutable .- 
+Mutable Object - Mutable means their contents can be changed after creation.
+example .- List, Dictionary, Set
+
+numbers = [10, 20, 30]
+numbers[0] = 100
+print(numbers) #Output-[100, 20, 30]
+
+
+Immutable Object .- Immutable means their contents cannot be changed after creation.
+
+example - Integer, Float, String, Tuple, Boolean
+
+name = "Python"
+
+name[0] = "J"
+
+This produces a TypeError, because strings are immutable.
